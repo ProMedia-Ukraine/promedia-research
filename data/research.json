@@ -239,5 +239,68 @@
         "url": "https://news.promedia.report/crh/article/chomu-frylansery-po-riznomu-perezhyvaiut-nestabilnist"
       }
     }
+  },
+  {
+    "id": "komar-neo-ukrainianisms-dog-whistles-retelling",
+    "year": 2026,
+    "date": "2026-12-08",
+    "authors": {
+      "uk": [
+        "Олена Комар (переказ ПроМедіа)"
+      ],
+      "en": [
+        "Olena Komar (retold by ProMedia)"
+      ],
+      "crh": [
+        "Olena Komar (ProMedia añlatması)"
+      ]
+    },
+    "publisher": "Тези конференції «Російська війна проти України: трансформації соціальних інституцій і практик» (НаУКМА, 2026); переказ — ГО «ПроМедіа», серія «Наука про медіа»",
+    "originalUrl": "",
+    "tags": {
+      "uk": [
+        "переказ",
+        "Наука про медіа",
+        "пропаганда",
+        "мова ворожнечі"
+      ],
+      "en": [
+        "retelling",
+        "Media Science",
+        "propaganda",
+        "hate speech"
+      ],
+      "crh": [
+        "añlatma",
+        "Mediya aqqında ilim",
+        "propaganda",
+        "nefret tili"
+      ]
+    },
+    "title": {
+      "uk": "Як російська пропаганда перетворює українські слова на зброю",
+      "en": "How Russian propaganda turns Ukrainian words into weapons",
+      "crh": "Rus propagandası ukrain sözlerini nasıl silâağa çevire"
+    },
+    "summary": {
+      "uk": "Переказ тез Олени Комар (КНУ імені Тараса Шевченка): як «незалежная», «мова», «перемога» та інші україномізми працюють у російських медіа як «собачий свисток» — закодована мова зневаги, і чому журналістам не варто перекладати їх нейтрально.",
+      "en": "A retelling of a paper by Olena Komar (Taras Shevchenko National University of Kyiv): how \"nezalezhnaya\", \"mova\", \"peremoga\" and other Ukrainianisms work in Russian media as a \"dog whistle\", a coded language of contempt, and why journalists should not translate them neutrally.",
+      "crh": "Olena Komarnıñ (Kyivdeki Taras Şevçenko adına Milliy universiteti) tezisleriniñ añlatması: «nezalezhnaya», «mova», «peremoga» ve diger ukrainizmler Rus mediyasında «it fitçigi» — kodlanğan aqaret tili olaraq nasıl çalışa ve jurnalistler olarnı ne içün neytral tercime etmemeli."
+    },
+    "languages": {
+      "uk": {
+        "type": "full",
+        "url": "https://news.promedia.report/article/yak-rosiiska-propahanda-peretvoriuie-ukrainski-slova-na-zbroiu"
+      },
+      "en": {
+        "type": "full",
+        "url": "https://news.promedia.report/en/article/yak-rosiiska-propahanda-peretvoriuie-ukrainski-slova-na-zbroiu"
+      },
+      "crh": {
+        "type": "full",
+        "url": "https://news.promedia.report/crh/article/yak-rosiiska-propahanda-peretvoriuie-ukrainski-slova-na-zbroiu"
+      }
+    },
+    "coverImageUrl": "https://news.promedia.report/img/news/komar-neoukrainizmy-cover.jpg"
   }
 ]
