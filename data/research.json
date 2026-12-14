@@ -56,7 +56,9 @@
         "type": "full",
         "url": "/research/state-membership-models-ukrainian-media-crh.html"
       }
-    }
+    },
+    "coverImageUrl": "/img/covers/state-membership-models-uk.jpg",
+    "coverImageUrlEn": "/img/covers/state-membership-models-en.jpg"
   },
   {
     "id": "membership-guide-ukrainian-translation",
@@ -114,7 +116,8 @@
         "type": "external",
         "url": "https://membershipguide.org/handbook"
       }
-    }
+    },
+    "coverImageUrl": "/img/covers/membership-guide.jpg"
   },
   {
     "id": "engaged-journalism-ukrainian-media-during-war",
@@ -176,7 +179,9 @@
         "type": "full",
         "url": "/research/engaged-journalism-ukrainian-media-during-war-crh.html"
       }
-    }
+    },
+    "coverImageUrl": "/img/covers/engaged-journalism-war-uk.jpg",
+    "coverImageUrlEn": "/img/covers/engaged-journalism-war-en.jpg"
   },
   {
     "id": "van-t-hof-freelancers-precarity-retelling",
@@ -238,7 +243,8 @@
         "type": "full",
         "url": "https://news.promedia.report/crh/article/chomu-frylansery-po-riznomu-perezhyvaiut-nestabilnist"
       }
-    }
+    },
+    "coverImageUrl": "https://news.promedia.report/img/social/103-cover-image-url-79b93db628.jpg"
   },
   {
     "id": "komar-neo-ukrainianisms-dog-whistles-retelling",
