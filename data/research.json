@@ -302,5 +302,194 @@
       }
     },
     "coverImageUrl": "https://news.promedia.report/img/news/komar-neoukrainizmy-cover.jpg"
+  },
+  {
+    "id": "dafalla-salih-gamal-mcluhan-hayles-ai-retelling",
+    "year": 2026,
+    "date": "2026-11-27",
+    "authors": {
+      "uk": [
+        "Ранія Дафалла, Гада Саліх, Халед Гамаль (переказ ПроМедіа)"
+      ],
+      "en": [
+        "Rania Dafalla, Ghada Salih, Khaled Gamal (retold by ProMedia)"
+      ],
+      "crh": [
+        "Rania Dafalla, Ghada Salih, Khaled Gamal (ProMedia añlatması)"
+      ]
+    },
+    "publisher": "Frontiers in Communication, 2026 (CC BY); переказ — ГО «ПроМедіа», серія «Наука про медіа»",
+    "originalUrl": "https://doi.org/10.3389/fcomm.2026.2003776",
+    "tags": {
+      "uk": [
+        "переказ",
+        "Наука про медіа",
+        "штучний інтелект",
+        "медіатеорія"
+      ],
+      "en": [
+        "retelling",
+        "Media Science",
+        "artificial intelligence",
+        "media theory"
+      ],
+      "crh": [
+        "añlatma",
+        "Mediya aqqında ilim",
+        "suniy zekâ",
+        "mediya nazariyesi"
+      ]
+    },
+    "title": {
+      "uk": "Хто обирає новини у вашій стрічці. Науковці перечитали Маклюена в епоху ШІ",
+      "en": "Who chooses the news in your feed? Researchers reread McLuhan in the age of AI",
+      "crh": "Lentañızdaki haberlerni kim saylay. İlim adamları McLuhan-nı suniy zekâ devirinde yañıdan oqudılar"
+    },
+    "summary": {
+      "uk": "Переказ статті науковців з ОАЕ у Frontiers in Communication: чи працює ідея Маршалла Маклюена про медіа як «розширення людини», коли алгоритми самі відбирають, ранжують і пишуть тексти, — і три запитання, які варто поставити кожній редакції.",
+      "en": "A retelling of a Frontiers in Communication article by researchers in the UAE: does Marshall McLuhan's idea of media as \"extensions of man\" still work when algorithms select, rank and write texts themselves, and three questions every newsroom should ask.",
+      "crh": "BAE ilim adamlarınıñ Frontiers in Communication jurnalındaki maqalesiniñ añlatması: algoritmler metinlerni özleri saylağanda, sıralağanda ve yazğanda, Marshall McLuhan-nıñ mediya «insannıñ kenişlemesi» olğanı aqqındaki fikiri ale çalışa mı — ve er bir redaktsiyağa berilmege arzığan üç sual."
+    },
+    "languages": {
+      "uk": {
+        "type": "full",
+        "url": "https://news.promedia.report/article/khto-obyraie-novyny-u-vashii-strichtsi-naukovtsi-perechytaly-makliuena"
+      },
+      "en": {
+        "type": "full",
+        "url": "https://news.promedia.report/en/article/khto-obyraie-novyny-u-vashii-strichtsi-naukovtsi-perechytaly-makliuena"
+      },
+      "crh": {
+        "type": "full",
+        "url": "https://news.promedia.report/crh/article/khto-obyraie-novyny-u-vashii-strichtsi-naukovtsi-perechytaly-makliuena"
+      }
+    },
+    "coverImageUrl": "https://news.promedia.report/img/news/maklyuen-geilz-shi-cover.jpg"
+  },
+  {
+    "id": "reset-tech-monetized-slopaganda-retelling",
+    "year": 2026,
+    "date": "2026-12-02",
+    "authors": {
+      "uk": [
+        "Reset Tech (переказ ПроМедіа)"
+      ],
+      "en": [
+        "Reset Tech (retold by ProMedia)"
+      ],
+      "crh": [
+        "Reset Tech (ProMedia añlatması)"
+      ]
+    },
+    "publisher": "Звіт Reset Tech «Monetized Slopaganda» (2026); переказ — ГО «ПроМедіа», серія «Наука про медіа»",
+    "originalUrl": "https://www.reset.tech/resources/monetized-slopaganda-research-report/",
+    "tags": {
+      "uk": [
+        "переказ",
+        "Наука про медіа",
+        "штучний інтелект",
+        "дезінформація"
+      ],
+      "en": [
+        "retelling",
+        "Media Science",
+        "artificial intelligence",
+        "disinformation"
+      ],
+      "crh": [
+        "añlatma",
+        "Mediya aqqında ilim",
+        "suniy zekâ",
+        "dezinformatsiya"
+      ]
+    },
+    "title": {
+      "uk": "Слопаганда як бізнес. Розслідування політичного ШІ-клікбейту",
+      "en": "Slopaganda as a business: an investigation into political AI clickbait",
+      "crh": "Slopaganda biznes olaraq. Suniy zekâ yaratqan siyasiy klikbeyt aqqında tahqiqat"
+    },
+    "summary": {
+      "uk": "Переказ звіту Reset Tech: 6601 анонімний акаунт, 962 тисячі дописів і понад 4 мільярди переглядів за вісім місяців — як YouTube, Facebook і TikTok монетизують політичний ШІ-клікбейт і «синтетичну журналістику».",
+      "en": "A retelling of a Reset Tech report: 6,601 anonymous accounts, 962,000 posts and more than 4 billion views in eight months — how YouTube, Facebook and TikTok monetize political AI clickbait and \"synthetic journalism\".",
+      "crh": "Reset Tech esabatınıñ añlatması: 6601 anonim akkaunt, 962 biñ derc ve sekiz ayda 4 milliarddan ziyade baquv — YouTube, Facebook ve TikTok suniy zekâ yaratqan siyasiy klikbeytni ve «sintetik jurnalistikanı» nasıl monetizatsiya ete."
+    },
+    "languages": {
+      "uk": {
+        "type": "full",
+        "url": "https://news.promedia.report/article/slopaganda-yak-biznes-rozsliduvannia-politychnoho-shi-klikbeitu"
+      },
+      "en": {
+        "type": "full",
+        "url": "https://news.promedia.report/en/article/slopaganda-yak-biznes-rozsliduvannia-politychnoho-shi-klikbeitu"
+      },
+      "crh": {
+        "type": "full",
+        "url": "https://news.promedia.report/crh/article/slopaganda-yak-biznes-rozsliduvannia-politychnoho-shi-klikbeitu"
+      }
+    },
+    "coverImageUrl": "https://news.promedia.report/img/news/slopaganda-reset-tech-cover.jpg"
+  },
+  {
+    "id": "subota-ejo-pravda-network-ukraine-retelling",
+    "year": 2026,
+    "date": "2026-12-14",
+    "authors": {
+      "uk": [
+        "Ірина Субота (переказ ПроМедіа)"
+      ],
+      "en": [
+        "Iryna Subota (retold by ProMedia)"
+      ],
+      "crh": [
+        "Iryna Subota (ProMedia añlatması)"
+      ]
+    },
+    "publisher": "Європейська обсерваторія журналістики (Україна), 2026; переказ — ГО «ПроМедіа», серія «Наука про медіа»",
+    "originalUrl": "https://ua.ejo-online.eu/9511/mediadoslidzhennia/troianskyi-kin-merezhi-vebsaitiv-pravda",
+    "tags": {
+      "uk": [
+        "переказ",
+        "Наука про медіа",
+        "пропаганда",
+        "дезінформація"
+      ],
+      "en": [
+        "retelling",
+        "Media Science",
+        "propaganda",
+        "disinformation"
+      ],
+      "crh": [
+        "añlatma",
+        "Mediya aqqında ilim",
+        "propaganda",
+        "dezinformatsiya"
+      ]
+    },
+    "title": {
+      "uk": "Російська мережа пропаганди пише також і українською",
+      "en": "A Russian propaganda network also writes in Ukrainian",
+      "crh": "Rus propaganda şebekesi ukrain tilinde de yaza"
+    },
+    "summary": {
+      "uk": "Переказ дослідження Європейської обсерваторії журналістики про мережу «Правда»: її сайти для України не створюють власних матеріалів — 1774 тексти за три місяці взято з 36 джерел, здебільшого анонімних російськомовних телеграм-каналів.",
+      "en": "A retelling of a European Journalism Observatory study of the Pravda network: its sites for Ukraine create no material of their own — 1,774 texts from three months came from just 36 sources, mostly anonymous Russian-language Telegram channels.",
+      "crh": "Avropa jurnalistika observatoriyasınıñ «Pravda» şebekesi aqqında tahqiqatınıñ añlatması: şebekeniñ Ukrayina içün saytları öz materiallarını yaratmay — üç ayda 1774 metin cemi 36 menbadan alınğan, çoqusı anonim rus tilli telegram-kanallardan."
+    },
+    "languages": {
+      "uk": {
+        "type": "full",
+        "url": "https://news.promedia.report/article/zvidky-merezha-pravda-bere-teksty-dlia-ukrainy-doslidzhennia"
+      },
+      "en": {
+        "type": "full",
+        "url": "https://news.promedia.report/en/article/zvidky-merezha-pravda-bere-teksty-dlia-ukrainy-doslidzhennia"
+      },
+      "crh": {
+        "type": "full",
+        "url": "https://news.promedia.report/crh/article/zvidky-merezha-pravda-bere-teksty-dlia-ukrainy-doslidzhennia"
+      }
+    },
+    "coverImageUrl": "https://news.promedia.report/img/social/320-cover-image-url-57cc46064f.jpg"
   }
 ]
