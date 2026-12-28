@@ -198,7 +198,7 @@
   font-weight: 800;
   letter-spacing: .07em;
   text-transform: uppercase;
-  color: var(--accent-dark);
+  color: #925600;
 }
 
 .cg-toc-list li { min-width: 0; }
@@ -246,7 +246,7 @@
   font-weight: 800;
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: var(--accent-dark);
+  color: #925600;
   margin: 68px 0 -6px;
 }
 
@@ -435,7 +435,7 @@
   display: inline-block;
   font-family: var(--serif);
   font-size: 13px;
-  color: var(--accent-dark);
+  color: #925600;
   font-weight: 700;
   margin-bottom: 8px;
 }
@@ -465,7 +465,7 @@
   letter-spacing: .04em;
 }
 
-.cg-metrics td.good { color: var(--green); font-weight: 700; white-space: nowrap; }
+.cg-metrics td.good { color: #14713e; font-weight: 700; white-space: nowrap; }
 
 /* ---------- toolbox definition list ---------- */
 

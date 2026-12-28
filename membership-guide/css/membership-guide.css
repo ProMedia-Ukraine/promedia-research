@@ -63,7 +63,7 @@
   font-weight: 800;
   letter-spacing: .07em;
   text-transform: uppercase;
-  color: var(--accent-dark);
+  color: #925600;
   margin-bottom: 8px;
 }
 
@@ -172,7 +172,7 @@
 .mg-chapter-card .num {
   font-family: var(--serif);
   font-size: 12.5px;
-  color: var(--accent-dark);
+  color: #925600;
   font-weight: 700;
 }
 
@@ -201,7 +201,7 @@
   border-radius: var(--radius-pill);
 }
 
-.mg-chapter-card .status.ready { background: var(--accent-tint); color: var(--accent-dark); }
+.mg-chapter-card .status.ready { background: var(--accent-tint); color: #925600; }
 .mg-chapter-card .status.soon { background: var(--silver-tint); color: var(--silver); }
 
 /* ---------- desktop two-column layout (sticky in-chapter TOC) ---------- */
@@ -351,7 +351,7 @@
   font-weight: 800;
   letter-spacing: .06em;
   text-transform: uppercase;
-  color: var(--accent-dark);
+  color: #925600;
   margin-bottom: 4px;
 }
 

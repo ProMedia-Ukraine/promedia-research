@@ -9,7 +9,7 @@
   --accent-dark: #d98a17;
   --accent-tint: #fff2dd;
   --text: #15142f;
-  --muted: #7c7c93;
+  --muted: #66667d;
   --border: #e7e7ef;
   --radius-lg: 26px;
   --radius-md: 18px;
@@ -154,7 +154,7 @@ html[lang="crh"] .network-crh { display: inline; }
 .hero-inner { max-width: 1080px; margin: 0 auto; }
 
 .eyebrow {
-  color: var(--accent-dark);
+  color: #925600;
   font-weight: 800;
   font-size: 12.5px;
   letter-spacing: 0.08em;
@@ -225,7 +225,7 @@ html[lang="crh"] .network-crh { display: inline; }
 
 .research-card-year {
   background: var(--accent-tint);
-  color: var(--accent-dark);
+  color: #925600;
   padding: 3px 10px;
   border-radius: var(--radius-pill);
 }
@@ -381,7 +381,7 @@ html[lang="crh"] .network-crh { display: inline; }
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--accent-dark);
+  color: #925600;
   margin: 0 0 10px;
 }
 
