@@ -571,3 +571,7 @@ html[lang="crh"] .network-crh { display: inline; }
 /* Optional editor-managed research covers */
 .research-card-cover-link {display:block; overflow:hidden; border-radius:10px;}
 .research-card-image {display:block; width:100%; aspect-ratio:3 / 2; height:auto; object-fit:cover; border-radius:10px;}
+
+/* Довгі посилання переносяться на вузькому екрані (28.12.2026). */
+.article-body a { overflow-wrap: anywhere; }
+@media (max-width: 480px) { .article-body th, .article-body td { padding: 6px; overflow-wrap: anywhere; hyphens: auto; } }
